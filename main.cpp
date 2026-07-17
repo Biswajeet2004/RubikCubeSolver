@@ -1,7 +1,3 @@
-//
-// Created by Devendra Pratap Singh  on 17-06-2026.
-//
-
 // NOTE : Don't include both RubikCubeBitboard and CornerDBMaker headers together.
 
 #include <bits/stdc++.h>
